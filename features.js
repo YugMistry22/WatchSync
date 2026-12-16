@@ -1,0 +1,1 @@
+export async function features({reply}){reply(404,{error:'Not found'})}
