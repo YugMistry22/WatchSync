@@ -1,0 +1,1 @@
+export function personal({reply}){return reply(404,{error:'Not found'})}

@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS sessions(token TEXT PRIMARY KEY,uid INTEGER,expires I
 const digest=t=>createHash('sha256').update(t).digest('hex');
 const attempts=new Map();
 setInterval(()=>attempts.clear(),600000).unref();
-const assets={'/':['index.html','text/html'],'/app.js':['app.js','text/javascript'],'/style.css':['style.css','text/css']};
+const assets={'/views.js':['views.js','text/javascript'],'/':['index.html','text/html'],'/app.js':['app.js','text/javascript'],'/style.css':['style.css','text/css']};
 http.createServer(async(req,res)=>{
  const url=new URL(req.url,'http://localhost');
  const reply=(code,data)=>{res.writeHead(code,{'Content-Type':'application/json','Cache-Control':'no-store'});res.end(JSON.stringify(data))};

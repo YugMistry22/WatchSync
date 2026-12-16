@@ -1,0 +1,1 @@
+import {app,api} from './app.js';export function view(){app.innerHTML='<h1>Account</h1><button>Sign out</button>';app.querySelector('button').onclick=async()=>{await api('logout',{});location.href='/';}}
